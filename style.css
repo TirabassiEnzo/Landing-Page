@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&display=swap');
+@font-face {
+    font-family: "Arial MT Pro";
+    src: url("fonts/arial-mt-pro.woff2") format("woff2"),
+         url("fonts/arial-mt-pro.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 97.3vh;
+    background: linear-gradient( white,rgb(19, 19, 19));
+    overflow: hidden;
+}
+.cabecalho{
+    background-color: #1f1e20;
+    width: 1480px;
+    height: 60px;
+    margin: 20px;
+    border-radius: 50px;
+    position: relative;
+}
+h1{
+    font-family: "Antonio", sans-serif;
+    color: #9fd4ff;
+    position: absolute;
+    top: 30px;
+    left: 650px;
+}
+.home{
+    width: 27px;
+    position: absolute;
+    top: 35px;
+    left: 40px;
+}
+.menu{
+    width: 27px;
+    position: absolute;
+    top: 35px;
+    left: 70px;
+}
+.search{
+    width: 27px;
+    position: absolute;
+    top: 35px;
+    right: 40px;
+}
+.sobre{
+    font-family: "Antonio", sans-serif;
+    color: #b8b8b8;
+    position: absolute;
+    top: 38px;
+    right: 80px;
+}
+.consultoria{
+    background-color: #9fd4ff;
+    border-radius: 15px;
+    width: 600px;
+    height: 480px;
+    position: relative;
+    top: 10px;
+    left: 250px;
+}
+.italia{
+    width: 330px;
+    height: 230px;
+    border-radius: 15px;
+    position: absolute;
+    top: 110px;
+    left: 865px;
+}
+.italia2{
+    position: absolute;
+    top: 300px;
+    left: 880px;
+    color: aliceblue;
+    font-family: "Antonio", sans-serif;
+}
+.flecha1{
+    width: 25px;
+    position: absolute;
+    top: 300px;
+    left: 1150px;
+}
+.franca{
+    width: 330px;
+    height: 230px;
+    border-radius: 15px;
+    position: absolute;
+    top: 355px;
+    left: 865px;
+}
+.franca2{
+    position: absolute;
+    top: 545px;
+    left: 880px;
+    color: aliceblue;
+    font-family: "Antonio", sans-serif;
+}
+.flecha2{
+    position: absolute;
+    top: 545px;
+    left: 1150px;
+}
+#consul{
+    position: absolute;
+    font-family: "Arial MT Pro", Arial, sans-serif;
+    color: #1f1e20;
+    font-size: 50px;
+    top: 130px;
+    left: 275px;
+}
+.text1{
+    position: absolute;
+    top: 280px;
+    left: 275px;
+    width: 400px;
+    height: 35px;
+    border-radius: 50px;
+    border: none;
+}
+.nome{
+    position: absolute;
+    font-family: "Arial MT Pro", Arial, sans-serif;
+    top: 260px;
+    left: 275px;
+}
+.text2{
+    position: absolute;
+    top: 360px;
+    left: 275px;
+    width: 400px;
+    height: 35px;
+    border-radius: 50px;
+    border: none;
+}
+.telefone{
+    position: absolute;
+    font-family: "Arial MT Pro", Arial, sans-serif;
+    top: 340px;
+    left: 275px;
+}
+.text3{
+    position: absolute;
+    top: 440px;
+    left: 275px;
+    width: 400px;
+    height: 35px;
+    border-radius: 50px;
+    border: none;
+}
+.email{
+    position: absolute;
+    font-family: "Arial MT Pro", Arial, sans-serif;
+    top: 420px;
+    left: 275px;
+}
+button{
+    width: 400px;
+    height: 40px;
+    position: absolute;
+    font-family: "Arial MT Pro", Arial, sans-serif;
+    top: 520px;
+    left: 275px;
+    background-color: #1f1e20;
+    color: #b8b8b8;
+    border-radius: 50px;
+}
+footer{
+    background-color: #1f1e20;
+    padding: 10px;
+    position: absolute;
+    bottom: 0px;
+    width: 100%;
+}
+.rodape{
+    color: #b8b8b8;
+    margin-left: 50px;
+}
+.direitos{
+    color: #b8b8b8;
+    display: flex;
+    justify-content: center;
+}
